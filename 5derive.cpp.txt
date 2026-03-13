@@ -1,0 +1,51 @@
+#include<iostream>
+  2 using namespace std;
+  3 class base{
+  4    protected:
+  5       string name;
+  6    public:
+  7       virtual void display()
+  8       {
+  9          name="base";
+ 10          cout<<"in"<<name<<endl;
+ 11       }};
+ 12 class country:public base
+ 13 {
+ 14    protected:
+ 15    string s;
+ 16    public:
+ 17    void display()
+ 18       {
+ 19          s="india";
+ 20          cout<<s;
+ 21       }};
+ 22 class state:public country
+ 23 {
+ 24    protected:
+ 25    string a;
+ 26    public:
+ 27    void display()
+ 28    {
+ 29       a="tamil nadu";
+ 30       cout<<a;
+ 31    }};
+ 32 class district:public state
+ 33 {
+ 34    protected:
+ 35       string b;
+ 36    public:
+ 37       void display()
+ 38       {
+ 39          b="theni";
+ 40          cout<<b;
+ 41       }};
+ 42 class city:public district{
+ 43    protected:
+ 44       string c;
+ 45    public:
+ 46       void display()
+ 47       {
+ 48          c="allinagaram";
+ 49          cout<<c;
+ 50       }};
+ 51 main()

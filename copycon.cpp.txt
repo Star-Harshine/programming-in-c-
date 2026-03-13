@@ -1,0 +1,41 @@
+ #include<iostream>
+  2 using namespace std;
+  3 class student
+  4 {
+  5    private:
+  6       int regno,cc;
+  7       string name;
+  8    public:
+  9       void get()
+ 10       {
+ 11          cout<<" enter the name of the student:";
+ 12          cin>>name;
+ 13          cout<<"enter the register number";
+ 14          cin>>regno;
+ 15       }
+ 16       void display()
+ 17       {
+ 18          cout<<"the name of the student"<<name<<" "<<"register number"<<regno<<" "<<"collegecode"<<cc<<endl;
+ 19       }
+ 20       student(){
+ 21          cc=9517;
+ 22       }
+ 23       student(student &obj)
+ 24       {
+ 25          cc=obj.cc;
+ 26       }};
+ 27 int main()
+ 28 {
+ 29    student s1;
+ 30    s1.get();
+ 31    student s2=s1;
+ 32    s2.get();
+ 33    student s3(s1);
+ 34    s3.get();
+ 35    s1.display();
+ 36    s2.display();
+ 37    s3.display();
+ 38    return 0;
+ 39 }
+ 40
+~                                                                                                                                                                                                    ~                         

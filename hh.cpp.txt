@@ -1,0 +1,10 @@
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+int main()
+{
+    char a[50],b[50];
+    cin>>a>>b;
+    cout<<"Name:"<<a<<endl;
+    cout<<"Password:"<<b;
+}
